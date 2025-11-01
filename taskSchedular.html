@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        .contains {
+            margin: auto;
+            width: 700px;
+            margin-bottom: 10px;
+            border: 2px solid black;
+            padding: 10px;
+            box-shadow: 5px 10px #888888;
+        }
+
+        .input-field {
+            display: flex;
+            gap: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: green;
+            padding: 10px;
+        }
+
+        .table-data {
+            width: 700px;
+            /* border: 1px solid black; */
+            padding: 10px;
+            margin: auto;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        #editBtn {
+            display: none;
+        }
+
+        .btn-click button {
+            padding: 10px;
+            background-color: green;
+            color: white;
+        }
+
+        .mark-done {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contains">
+        <h1>Task Scheduler</h1>
+        <div class="input-field">
+            <input type="text" placeholder="Enter task" id="task">
+            <select name="" id="priority">
+                <option value="" disabled selected>Top Priority</option>
+                <option value="top">Priority: top</option>
+                <option value="medium">Priority: medium</option>
+                <option value="low">Priority: low</option>
+            </select>
+            <input type="date" id="date">
+            <!-- <select type="text" id="status" placeholder="What's your Status?">
+                <option value="" disabled selected>Select Your Option</option>
+                <option value="Pending">Pending</option>
+                <option value="Progress">Progress</option>
+                <option value="Completed">Completed</option>
+            </select> -->
+            <br><br>
+            <div class="btn-click">
+                <button onclick="Addtask()" id="addBtn">Add task</button>
+                <button onclick="Update()" id="editBtn">Edit task</button>
+
+
+            </div>
+        </div>
+        <div class="table-data">
+            <table border="1px" cellspacing="0">
+                <thead>
+                    <tr>
+                        <td>SN</td>
+                        <td>Task</td>
+                        <td>Priority</td>
+                        <td>Date</td>
+                        <td>Status</td>
+                        <td>Action</td>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+   <script src="script.js"></script>
+</body>
+
+</html>
